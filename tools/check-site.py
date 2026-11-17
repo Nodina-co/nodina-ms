@@ -10,10 +10,14 @@ ROUTES = {
     "fr": ["/fr/", "/fr/selection-des-talents/", "/fr/manifeste/", "/fr/contact/", "/fr/confidentialite/", "/fr/cookies/", "/fr/mentions-legales/", "/fr/solutions-ia-sur-mesure/", "/fr/equipes-ai-native/", "/fr/blog/"],
     "en": ["/en/", "/en/vetting/", "/en/manifesto/", "/en/contact/", "/en/privacy/", "/en/cookies/", "/en/legal-notice/", "/en/custom-ai-solutions/", "/en/ai-native-teams/", "/en/blog/"],
 }
-# Blog posts, paired FR/EN by translation; a post without a translation would list its own path twice.
+# Blog posts, paired by topic key; None means that version is not published yet.
 POSTS = [
     ("/fr/blog/premier-processus-a-automatiser/", "/en/blog/first-process-to-automate/"),
     ("/fr/blog/poc-ia-production/", "/en/blog/why-ai-pilots-never-reach-production/"),
+    ("/fr/blog/choisir-agence-ia/", "/en/blog/how-to-evaluate-ai-consulting-firm/"),
+    (None, "/en/blog/what-is-an-ai-native-engineer/"),
+    ("/fr/blog/prix-projet-ia/", "/en/blog/what-drives-ai-project-cost/"),
+    ("/fr/blog/traitement-documents-ia/", None),
 ]
 HIDDEN_ROUTES = {"/fr/profils/", "/en/engineers/"}
 
@@ -23,7 +27,7 @@ class Page(HTMLParser):
         super().__init__()
         self.elements, self.ids, self.duplicates, self.texts = [], set(), [], []
         self.in_title, self.title = False, ""
-        self.in_json, self.json = False, ""
+        self.in_json, self.json_blocks = False, []
         self.in_profile, self.profile_images = False, 0
         self.profile_links = []
         self.profile_texts = []
@@ -45,6 +49,7 @@ class Page(HTMLParser):
         self.in_title = self.in_title or tag == "title"
         if tag == "script" and attr.get("type") == "application/ld+json":
             self.in_json = True
+            self.json_blocks.append("")
 
     def handle_endtag(self, tag):
         if tag == 'article': self.in_profile = False
@@ -54,7 +59,7 @@ class Page(HTMLParser):
     def handle_data(self, data):
         if self.in_profile: self.profile_texts.append(data)
         if self.in_title: self.title += data
-        if self.in_json: self.json += data
+        if self.in_json: self.json_blocks[-1] += data
         self.texts.append(data)
 
     def attrs(self, tag):
@@ -64,11 +69,12 @@ class Page(HTMLParser):
 def check():
     errors = []
     pairs = list(zip(ROUTES['fr'], ROUTES['en'])) + POSTS
-    pages = {route: Page((ROOT / route.lstrip('/') / 'index.html').read_text()) for pair in pairs for route in pair}
+    pages = {route: Page((ROOT / route.lstrip('/') / 'index.html').read_text()) for pair in pairs for route in pair if route}
     titles, descriptions = set(), set()
     for locale, column in [('fr', 0), ('en', 1)]:
         for index, pair in enumerate(pairs):
             route = pair[column]
+            if route is None: continue
             page = pages[route]
             def require(condition, message):
                 if not condition: errors.append(f"{route}: {message}")
@@ -89,9 +95,13 @@ def check():
             require(og == 'https://nodina.com/assets/og/' + route.strip('/').replace('/', '-') + '.png' and (ROOT / og.replace('https://nodina.com/', '')).is_file(), 'missing or wrong OG image')
             require(meta.get('og:image:width') == '1200' and meta.get('og:image:height') == '630', 'OG image size must be declared 1200x630')
             alternates = {a.get('hreflang'): a.get('href') for a in page.attrs('link') if a.get('hreflang')}
-            expected = {'fr-FR': 'https://nodina.com' + pair[0], 'en-US': 'https://nodina.com' + pair[1], 'x-default': 'https://nodina.com/'}
+            expected = {lang: 'https://nodina.com' + path for lang, path in zip(['fr-FR', 'en-US'], pair) if path}
+            expected['x-default'] = 'https://nodina.com/'
             require(alternates == expected, 'language alternates do not match route map')
-            require(bool(json.loads(page.json)['@graph']), 'missing structured data')
+            schemas = [json.loads(block) for block in page.json_blocks]
+            require(any(schema.get('@graph') for schema in schemas), 'missing structured data')
+            if route == '/en/blog/what-is-an-ai-native-engineer/':
+                require(any(schema.get('@type') == 'DefinedTerm' and schema.get('name') == 'AI-native engineer' for schema in schemas), 'missing AI-native engineer definition schema')
             scripts = page.attrs('script')
             require(sum(a.get('id') == 'analytics-config' and a.get('type') == 'application/json' for a in scripts) == 1, 'expected one analytics configuration')
             require('analytics-consent' in page.ids, 'missing consent panel')

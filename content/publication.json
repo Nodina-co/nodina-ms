@@ -171,7 +171,7 @@
       "path": "/fr/blog/",
       "status": "published",
       "approvedOn": "2026-10-26",
-      "modifiedOn": "2026-10-28",
+      "modifiedOn": "2026-11-17",
       "publishedOn": "2026-10-26"
     },
     {
@@ -180,7 +180,7 @@
       "path": "/en/blog/",
       "status": "published",
       "approvedOn": "2026-10-26",
-      "modifiedOn": "2026-10-28",
+      "modifiedOn": "2026-11-17",
       "publishedOn": "2026-10-26"
     },
     {
@@ -218,6 +218,60 @@
       "approvedOn": "2026-10-28",
       "modifiedOn": "2026-10-28",
       "publishedOn": "2026-10-28"
+    },
+    {
+      "id": "post",
+      "locale": "fr",
+      "path": "/fr/blog/choisir-agence-ia/",
+      "status": "published",
+      "approvedOn": "2026-11-05",
+      "modifiedOn": "2026-11-10",
+      "publishedOn": "2026-11-05"
+    },
+    {
+      "id": "post",
+      "locale": "en",
+      "path": "/en/blog/what-is-an-ai-native-engineer/",
+      "status": "published",
+      "approvedOn": "2026-11-05",
+      "modifiedOn": "2026-11-05",
+      "publishedOn": "2026-11-05"
+    },
+    {
+      "id": "post",
+      "locale": "fr",
+      "path": "/fr/blog/prix-projet-ia/",
+      "status": "published",
+      "approvedOn": "2026-11-10",
+      "modifiedOn": "2026-11-17",
+      "publishedOn": "2026-11-10"
+    },
+    {
+      "id": "post",
+      "locale": "en",
+      "path": "/en/blog/how-to-evaluate-ai-consulting-firm/",
+      "status": "published",
+      "approvedOn": "2026-11-10",
+      "modifiedOn": "2026-11-10",
+      "publishedOn": "2026-11-10"
+    },
+    {
+      "id": "post",
+      "locale": "fr",
+      "path": "/fr/blog/traitement-documents-ia/",
+      "status": "published",
+      "approvedOn": "2026-11-17",
+      "modifiedOn": "2026-11-17",
+      "publishedOn": "2026-11-17"
+    },
+    {
+      "id": "post",
+      "locale": "en",
+      "path": "/en/blog/what-drives-ai-project-cost/",
+      "status": "published",
+      "approvedOn": "2026-11-17",
+      "modifiedOn": "2026-11-17",
+      "publishedOn": "2026-11-17"
     }
   ],
   "analytics": {

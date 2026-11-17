@@ -39,6 +39,12 @@ Quatre profils réels anonymisés validés par JD sont intégrés à la sélecti
 
 ## Plan éditorial restant
 
+**Publication du 17 novembre 2026 :** JD valide [FR #4, traitement de documents, OCR ou LLM](blog/fr/traitement-documents-ia.md) et [EN #4, what drives the cost of an AI project](blog/en/what-drives-ai-project-cost.md), avec leurs [briefs FR](briefs/traitement-documents-ia.md) et [EN](briefs/what-drives-ai-project-cost.md) : « Go pour publication sur le site. je me charge des publications LinkedIn ». Textes approuvés conservés (espace insécable ajoutée avant les deux-points du titre FR), `draft: false`, publication datée du 17 novembre. Version Cloudflare `b5236de6-ff2d-4b1b-9f9f-2708e36d1505` vérifiée à 100 %, 21 ressources HTTP 200 et identiques au paquet validé, 60 tests et audit des 30 pages réussis ; dix articles dans le RSS. La paire `ai-project-cost` (prix FR, coût EN) est réciproque. IndexNow reçu en HTTP 200 pour chaque URL, indexation non confirmée ; demande d'indexation Google Search Console faite par JD pour les deux URL, confirmée le 17 novembre. Relais LinkedIn programmés par JD lui-même pour les 24 et 26 novembre 2026, confirmation reçue le 17 novembre ; FR le mardi 24 et EN le jeudi 26, à 08:00 Europe/Paris (CET, UTC+1), attribution et heure confirmées par JD. Statut programmé ; publication effective à venir. [Compte rendu](../reports/posts-publication-20261117.md). Sources reliées à C266–C269 ainsi qu'à C249, C265 et C228. Prochains sujets non rédigés : FR #5 (hébergement d'un LLM et données) et EN #5 (staff augmentation, outsourcing ou équipe intégrée).
+
+**Publication du 10 novembre 2026 :** JD valide [FR #3, prix d'un projet IA](blog/fr/prix-projet-ia.md) et [EN #3, choix d'un cabinet de conseil IA](blog/en/how-to-evaluate-ai-consulting-firm.md), avec leurs [briefs FR](briefs/prix-projet-ia.md) et [EN](briefs/how-to-evaluate-ai-consulting-firm.md). Textes approuvés conservés, `draft: false`, publication datée du 10 novembre. Version Cloudflare `13311038-bdc5-44bd-a9fa-585850a2c35e` vérifiée à 100 %, 16 ressources HTTP 200 et identiques au paquet validé, 57 tests et audit des 28 pages réussis ; huit articles dans le RSS. IndexNow reçu en HTTP 200 pour chaque URL, indexation non confirmée ; Google Search Console à demander manuellement. Relais LinkedIn programmés manuellement par JD sur la page NODINA, confirmation reçue le 10 novembre : mardi 17 novembre 2026 pour FR et jeudi 19 novembre 2026 pour EN, à 08:00 Europe/Paris (CET, UTC+1). Statut programmé ; publication effective à venir. [Compte rendu](../reports/posts-publication-20261110.md#relais-linkedin-programmés-par-jd). Sources reliées à C261–C265 ainsi qu'à C249 et C228. Prochains sujets non rédigés : FR #4 (documents, OCR ou LLM) et EN #4 (coût d'un projet IA).
+
+**Publication du 5 novembre 2026 :** JD a validé les textes et demandé la publication de [FR #2, comment choisir une agence IA](blog/fr/choisir-agence-ia.md) et [EN #2, what is an AI-native engineer?](blog/en/what-is-an-ai-native-engineer.md). Les deux articles sont publiés avec leurs textes approuvés inchangés, auteur, FAQ et images Open Graph. Version Cloudflare `c8cbbe25-2d1d-4c2b-a7db-0b9a2783a726` à 100 %, HTTP 200 et empreintes publiques vérifiés ; six articles dans le RSS. IndexNow reçu en HTTP 200 pour chaque URL, indexation non confirmée ; Google Search Console à demander manuellement. Relais LinkedIn en attente d'accord. [Compte rendu et textes de relais proposés](../reports/posts-publication-20261105.md). Prochains sujets non rédigés : FR #3 (prix d'un projet IA) et EN #3 (choisir un cabinet de conseil IA). Les pendants de ces nouveaux articles restent prévus respectivement en EN #3 et FR #8.
+
 **Publication du 28 octobre 2026 :** JD a relu et approuvé les deux articles #1, puis demandé leur mise en production : [FR, POC IA et production](blog/fr/poc-ia-production.md) et [EN, AI pilots and production](blog/en/why-ai-pilots-never-reach-production.md). Les deux sont publiés, datés du 28 octobre, présents dans le Journal, le sitemap et le flux RSS, avec auteur nommé et FAQ structurées. Version Cloudflare `cee38248-37d2-44d3-b067-d8e1cf9dac35`, HTTP 200 vérifiés. [Compte rendu](../reports/posts-publication-20261028.md).
 
 Ce lancement ne termine pas les phases de recherche, clusters, requêtes et briefs PROMETHEUS. Le code repris de `main` comprend désormais le Journal et un premier article en français et en anglais ; le build de publication les inclut dans le flux RSS. Aucun guide supplémentaire n’est ajouté par cette révision. Les documents internes ne sont pas publiés.
@@ -57,3 +63,24 @@ GitHub Pages a été dépublié par JD. L’archive ancienne ne suffit pas à re
 |---|---|---|---|---|---|---|
 | post | fr | /fr/blog/poc-ia-production/ | published | 2026-10-28 | 2026-10-28 | 2026-10-28 |
 | post | en | /en/blog/why-ai-pilots-never-reach-production/ | published | 2026-10-28 | 2026-10-28 | 2026-10-28 |
+
+## Articles publiés le 5 novembre 2026
+
+| Page | Langue | Chemin canonique | État | Texte/structure validés | Modifiée | Publiée |
+|---|---|---|---|---|---|---|
+| post | fr | /fr/blog/choisir-agence-ia/ | published | 2026-11-05 | 2026-11-05 | 2026-11-05 |
+| post | en | /en/blog/what-is-an-ai-native-engineer/ | published | 2026-11-05 | 2026-11-05 | 2026-11-05 |
+
+## Articles publiés le 10 novembre 2026
+
+| Page | Langue | Chemin canonique | État | Texte/structure validés | Modifiée | Publiée |
+|---|---|---|---|---|---|---|
+| post | fr | /fr/blog/prix-projet-ia/ | published | 2026-11-10 | 2026-11-10 | 2026-11-10 |
+| post | en | /en/blog/how-to-evaluate-ai-consulting-firm/ | published | 2026-11-10 | 2026-11-10 | 2026-11-10 |
+
+## Articles publiés le 17 novembre 2026
+
+| Page | Langue | Chemin canonique | État | Texte/structure validés | Modifiée | Publiée |
+|---|---|---|---|---|---|---|
+| post | fr | /fr/blog/traitement-documents-ia/ | published | 2026-11-17 | 2026-11-17 | 2026-11-17 |
+| post | en | /en/blog/what-drives-ai-project-cost/ | published | 2026-11-17 | 2026-11-17 | 2026-11-17 |

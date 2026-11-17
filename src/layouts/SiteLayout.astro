@@ -13,7 +13,7 @@ import '../styles/analytics.css';
 import '../styles/legal.css';
 import '../styles/offers.css';
 import '../styles/blog.css';
-interface Props { locale: Locale; page: PageId; title?: string; description?: string; path?: string; alternates?: Record<Locale, string>; article?: { headline: string; description: string; datePublished: string; url: string; blog: string; author?: { name: string; url: string }; faq?: { question: string; answer: string }[] } }
+interface Props { locale: Locale; page: PageId; title?: string; description?: string; path?: string; alternates?: Partial<Record<Locale, string>>; article?: { headline: string; description: string; datePublished: string; url: string; blog: string; author?: { name: string; url: string }; faq?: { question: string; answer: string }[] } }
 const { locale, page, path = route(locale, page), alternates = { fr: route('fr', page), en: route('en', page) }, article } = Astro.props;
 const c = content[locale];
 const { title, description } = { ...metadata(locale, page), ...Astro.props };
@@ -44,8 +44,8 @@ const graph = {
   <title>{title}</title><meta name="description" content={description}/>
   <link rel="canonical" href={canonical}/>
   {!isPreview && <><link rel="alternate" type="text/markdown" href={canonical + 'index.md'}/><link rel="alternate" type="application/rss+xml" title="NODINA" href={origin + '/feed.xml'}/></>}
-  <link rel="alternate" hreflang="fr-FR" href={origin + alternates.fr}/>
-  <link rel="alternate" hreflang="en-US" href={origin + alternates.en}/>
+  {alternates.fr && <link rel="alternate" hreflang="fr-FR" href={origin + alternates.fr}/>}
+  {alternates.en && <link rel="alternate" hreflang="en-US" href={origin + alternates.en}/>}
   <link rel="alternate" hreflang="x-default" href={origin + '/'}/>
   <meta property="og:type" content={article ? 'article' : 'website'}/><meta property="og:site_name" content="NODINA"/>
   {article && <><meta property="article:published_time" content={article.datePublished}/><meta property="article:modified_time" content={article.datePublished}/></>}

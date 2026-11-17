@@ -1,5 +1,7 @@
 // Pick the site language for the root URL from the browser's Accept-Language header.
 // French-preferring browsers get /fr/; everyone else gets /en/.
+// A permanent redirect makes the localized URL canonical. Keep no-store and Vary
+// so a later visit can still follow a changed browser language preference.
 export function preferredLocale(acceptLanguage = '') {
   const ranked = String(acceptLanguage).split(',').map((part, index) => {
     const [tag, ...params] = part.trim().toLowerCase().split(';');
@@ -20,7 +22,7 @@ export function rootRedirect(request) {
   if (url.pathname !== '/') return null;
   const locale = preferredLocale(request.headers.get('accept-language') || '');
   return new Response(null, {
-    status: 302,
+    status: 301,
     headers: { Location: `/${locale}/${url.search}`, Vary: 'Accept-Language', 'Cache-Control': 'no-store' },
   });
 }
