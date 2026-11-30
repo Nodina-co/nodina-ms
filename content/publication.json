@@ -171,7 +171,7 @@
       "path": "/fr/blog/",
       "status": "published",
       "approvedOn": "2026-10-26",
-      "modifiedOn": "2026-11-17",
+      "modifiedOn": "2026-11-25",
       "publishedOn": "2026-10-26"
     },
     {
@@ -180,7 +180,7 @@
       "path": "/en/blog/",
       "status": "published",
       "approvedOn": "2026-10-26",
-      "modifiedOn": "2026-11-17",
+      "modifiedOn": "2026-11-25",
       "publishedOn": "2026-10-26"
     },
     {
@@ -261,7 +261,7 @@
       "path": "/fr/blog/traitement-documents-ia/",
       "status": "published",
       "approvedOn": "2026-11-17",
-      "modifiedOn": "2026-11-17",
+      "modifiedOn": "2026-11-25",
       "publishedOn": "2026-11-17"
     },
     {
@@ -270,8 +270,26 @@
       "path": "/en/blog/what-drives-ai-project-cost/",
       "status": "published",
       "approvedOn": "2026-11-17",
-      "modifiedOn": "2026-11-17",
+      "modifiedOn": "2026-11-25",
       "publishedOn": "2026-11-17"
+    },
+    {
+      "id": "post",
+      "locale": "fr",
+      "path": "/fr/blog/integrer-llm-entreprise-donnees/",
+      "status": "published",
+      "approvedOn": "2026-11-25",
+      "modifiedOn": "2026-11-25",
+      "publishedOn": "2026-11-25"
+    },
+    {
+      "id": "post",
+      "locale": "en",
+      "path": "/en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/",
+      "status": "published",
+      "approvedOn": "2026-11-25",
+      "modifiedOn": "2026-11-25",
+      "publishedOn": "2026-11-25"
     }
   ],
   "analytics": {

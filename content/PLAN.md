@@ -84,3 +84,12 @@ GitHub Pages a été dépublié par JD. L’archive ancienne ne suffit pas à re
 |---|---|---|---|---|---|---|
 | post | fr | /fr/blog/traitement-documents-ia/ | published | 2026-11-17 | 2026-11-17 | 2026-11-17 |
 | post | en | /en/blog/what-drives-ai-project-cost/ | published | 2026-11-17 | 2026-11-17 | 2026-11-17 |
+
+## Articles publiés le 25 novembre 2026
+
+[Compte rendu de publication](../reports/posts-publication-20261125.md)
+
+| Page | Langue | Chemin canonique | État | Texte/structure validés | Modifiée | Publiée |
+|---|---|---|---|---|---|---|
+| post | fr | /fr/blog/integrer-llm-entreprise-donnees/ | published | 2026-11-25 | 2026-11-25 | 2026-11-25 |
+| post | en | /en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/ | published | 2026-11-25 | 2026-11-25 | 2026-11-25 |

@@ -18,6 +18,8 @@ POSTS = [
     (None, "/en/blog/what-is-an-ai-native-engineer/"),
     ("/fr/blog/prix-projet-ia/", "/en/blog/what-drives-ai-project-cost/"),
     ("/fr/blog/traitement-documents-ia/", None),
+    ("/fr/blog/integrer-llm-entreprise-donnees/", None),
+    (None, "/en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/"),
 ]
 HIDDEN_ROUTES = {"/fr/profils/", "/en/engineers/"}
 

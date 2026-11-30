@@ -43,7 +43,7 @@ Formats: **guide** (how-to with checklist), **decision** (comparison table), **d
 | 2 | Comment choisir une agence IA : sept questions avant de signer *(published 2026-11-05)* | comment choisir une agence IA | F01 | decision | Conseil IA | One-sentence definitions; the seven questions; what a proposal contains; "classements" are self-published |
 | 3 | Ce qui fait le prix d'un projet IA (sans grille tarifaire) *(published 2026-11-10)* | combien coûte un projet IA | F09 | guide | Conseil IA | Cost drivers; build vs run; how NODINA prices (proposal, no equity, no fees); compute the cost of the problem today |
 | 4 | Factures et documents : OCR ou LLM, et où mettre le contrôle humain *(published 2026-11-17)* | traitement de documents IA | F04 | guide | Conseil IA | IDP definition; OCR vs LLM table; checkpoint pattern; e-invoicing calendar linked (impots.gouv.fr) |
-| 5 | Intégrer un LLM sans exposer vos données : API, cloud privé ou on-premise | intégrer un LLM dans son entreprise | F08 | decision | Conseil IA | Three hosting options compared; DPA and training-exclusion clauses; CNIL fiches linked; "pas un cabinet d'avocats" |
+| 5 | Où héberger un LLM d’entreprise pour garder la maîtrise des données ? *(published 2026-11-25)* | intégrer un LLM dans son entreprise | F08 | decision | Conseil IA | Three hosting options compared; DPA and training-exclusion clauses; CNIL fiches linked; "pas un cabinet d'avocats" |
 | 6 | Régie, ESN, freelance ou équipe intégrée : renforcer une équipe produit en 2026 | agence IA ou freelance | F10 + F11 | decision | AI-native Teams | Six-criteria table; embedded team described factually; three-week timeline with conditions; IP and access terms |
 | 7 | Agent IA en entreprise : quand c'est la bonne réponse, quand une automatisation suffit | agent IA entreprise | F06 | decision | Conseil IA | Definitions (assistant, agent, workflow agentique); variability × cost-of-error rule; checkpoint; risks with mitigations |
 | 8 | Développeur AI-native : définition, et ce que nous examinons | développeur AI-native | F12 | definition | AI-native Teams | Definition sentence; context / verification / evaluation; NODINA Select six dimensions; METR 2025 and DX/Jellyfish studies dated |
@@ -66,7 +66,7 @@ Formats: **guide** (how-to with checklist), **decision** (comparison table), **d
 | 2 | What is an AI-native engineer? *(published 2026-11-05)* | ai native engineers | E12 | definition | AI-native Teams | `DefinedTerm`; AI-native vs AI-enabled vs AI engineer; context / verification / evaluation; METR 2025 RCT and DX reports dated; NODINA Select lens |
 | 3 | How to evaluate an AI consulting firm: the questions to ask before you sign *(published 2026-11-10)* | how to choose an ai consulting company | E01 | decision | AI Consulting | Provider-type definitions; questions; red flags; what a proposal contains; when NODINA is not the fit |
 | 4 | What drives the cost of an AI project *(published 2026-11-17)* | how much does an ai project cost | E09 | guide | AI Consulting | Cost drivers; build vs run; pricing models explained; NODINA's model; ROI from the cost of the problem; external benchmarks linked, not restated |
-| 5 | Staff augmentation vs outsourcing vs an embedded senior team | hire vs outsource developers | E10 | decision | AI-native Teams | Six-criteria table; embedded model facts (week three, your repos, no equity); TCO logic with public salary sources linked; exit terms |
+| 5 | Staff augmentation vs outsourcing vs an embedded senior team *(published 2026-11-25)* | hire vs outsource developers | E10 | decision | AI-native Teams | Six-criteria table; embedded model facts (week three, your repos, no equity); TCO logic with public salary sources linked; exit terms |
 | 6 | LLM or OCR for invoices and contracts: document extraction with a human checkpoint | ai document processing | E04 | guide | AI Consulting | IDP definition; OCR / template IDP / LLM table; thresholds, exception queue, sampling; ERP integration; hypothetical numbers labelled |
 | 7 | Enterprise RAG: what it actually takes (a CTO's guide) | enterprise rag | E05 | guide | AI Consulting | Definition; four decisive factors; why "train on our data" is usually wrong; evaluation; run cost drivers |
 | 8 | When an AI agent is the wrong answer | ai agents for business | E06 | decision | AI Consulting | Definitions; variability × cost-of-error rule; checkpoint patterns; what agents are bad at, dated; HN production lessons linked |
@@ -108,23 +108,18 @@ Rule added 2026-10-26 by the operator. Applies to every post in either queue, in
 
 What this checklist does not do: it never requests indexing of a page that is not deployed, never submits URLs in bulk "by principle" (see SUMMARY.md), and never posts to LinkedIn, Clutch or any directory without JD's explicit yes for that item.
 
-### Confirmed LinkedIn slots for the November 10 articles
+### November LinkedIn posts
 
-JD confirmed in this chat on November 10, 2026 that he scheduled both posts manually on the NODINA company page. Times below are Europe/Paris (CET, UTC+1). Status: scheduled, not yet published.
+JD supplied a screenshot of LinkedIn Content engagement on November 24. The selected reporting period is November 9–23. The post dates below come from the “Posted by” rows. The November 24 post is visible with dashes in its metrics. JD confirmed 08:00 Europe/Paris as the scheduled time for the November 17, 19, 24 and 26 posts. The screenshot shows publication dates only.
 
-| Article | Language | LinkedIn date | Time | Status and evidence |
-|---|---|---|---|---|
-| Ce qui fait le prix d'un projet IA (sans grille tarifaire) | FR | Tuesday 2026-11-17 | 08:00 | Scheduled manually by JD, confirmed in chat |
-| How to evaluate an AI consulting firm: the questions to ask before you sign | EN | Thursday 2026-11-19 | 08:00 | Scheduled manually by JD, confirmed in chat |
-
-### LinkedIn slots confirmed for the November 17 articles
-
-JD confirmed in this chat on November 17, 2026: "j'ai planifier les posts pour le 24 et 26 novembre sur LinkedIn". Scheduled by JD himself on LinkedIn; no agent action and no independent check of the queue. JD then confirmed the mapping and time below ("oui je confirme"). Times are Europe/Paris (CET, UTC+1). Status: scheduled, not yet published.
-
-| Article | Language | LinkedIn date | Time | Status and evidence |
-|---|---|---|---|---|
-| Factures et documents : OCR ou LLM, et où mettre le contrôle humain | FR | Tuesday 2026-11-24 | 08:00 | Scheduled by JD, confirmed in chat |
-| What drives the cost of an AI project | EN | Thursday 2026-11-26 | 08:00 | Scheduled by JD, confirmed in chat |
+| LinkedIn date | Article | Language | Status | Impressions shown | Clicks shown |
+|---|---|---|---|---:|---:|
+| 2026-11-10 | Comment choisir une agence IA | FR | Published | 12 | 0 |
+| 2026-11-12 | What is an AI-native engineer? | EN | Published | 7 | 0 |
+| 2026-11-17 | Ce qui fait le prix d'un projet IA | FR | Published | 11 | 0 |
+| 2026-11-19 | How to evaluate an AI consulting firm | EN | Published | 18 | 1 |
+| 2026-11-24 | Factures et documents : OCR ou LLM, et où mettre le contrôle humain | FR | Published | Unavailable | Unavailable |
+| 2026-11-26 | What drives the cost of an AI project | EN | Scheduled by JD | | |
 
 ## 4. Page work the research justifies (not posts)
 
@@ -151,6 +146,12 @@ From the 26 October observations in [research/ai-queries.md](../research/ai-quer
 From the first Search Console export (around 6 November): impressions and clicks per post, queries with impressions and no clicks (become FAQ entries), posts ranking 5–20 (strengthen first). From GA4: contact form views and `generate_lead` events with the journal page as the landing or prior page, read with the limits in [analytics.md](analytics.md). From the assistant protocol: citations of nodina.com per prompt, re-run quarterly. A post is reviewed after 28 days and again after 90; nothing is judged earlier.
 
 ## 8. Log
+
+- 2026-11-25 — JD approved publication of [FR #5](https://nodina.com/fr/blog/integrer-llm-entreprise-donnees/) and [EN #5](https://nodina.com/en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/). Both live and verified. IndexNow HTTP 200 for each URL. Google Search Console manual request pending. JD confirmed that he scheduled both LinkedIn posts himself. The slots discussed were December 1 (FR) and December 3 (EN) at 08:00 Europe/Paris. [Publication report](../reports/posts-publication-20261125.md).
+
+- 2026-11-24 — FR #5 [hosting a business LLM](briefs/integrer-llm-entreprise-donnees.md) and EN #5 [choosing an engineering team model](briefs/staff-augmentation-vs-outsourcing-vs-embedded-team.md) drafted at JD’s request. Both await editorial review with `draft: true`. Research and preparation date: November 24.
+
+- 2026-11-24 — JD shared the LinkedIn Content engagement screenshot confirming publication of the five November 10–24 posts listed above. The November 26 English cost article remains scheduled.
 
 - 2026-11-17 — JD confirmed the LinkedIn mapping and time ("oui je confirme"): `document-extraction` FR on Tuesday 2026-11-24 and `ai-project-cost` EN on Thursday 2026-11-26, both at 08:00 Europe/Paris (CET, UTC+1), on the NODINA company page. Scheduled by JD, not independently verified; not yet published.
 - 2026-11-17 — JD confirmed in chat that he requested Google indexing in Search Console for https://nodina.com/fr/blog/traitement-documents-ia/ and https://nodina.com/en/blog/what-drives-ai-project-cost/. Manual request confirmed by JD, not independently verified; indexation not confirmed.
