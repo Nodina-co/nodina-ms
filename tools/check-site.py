@@ -17,9 +17,11 @@ POSTS = [
     ("/fr/blog/choisir-agence-ia/", "/en/blog/how-to-evaluate-ai-consulting-firm/"),
     (None, "/en/blog/what-is-an-ai-native-engineer/"),
     ("/fr/blog/prix-projet-ia/", "/en/blog/what-drives-ai-project-cost/"),
-    ("/fr/blog/traitement-documents-ia/", None),
+    ("/fr/blog/traitement-documents-ia/", "/en/blog/llm-vs-ocr-document-extraction/"),
     ("/fr/blog/integrer-llm-entreprise-donnees/", None),
-    (None, "/en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/"),
+    ("/fr/blog/regie-esn-equipe-integree/", "/en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/"),
+    ("/fr/blog/agent-ia-entreprise-quand/", None),
+    (None, "/en/blog/enterprise-rag-what-it-takes/"),
 ]
 HIDDEN_ROUTES = {"/fr/profils/", "/en/engineers/"}
 

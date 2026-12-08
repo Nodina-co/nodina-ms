@@ -171,7 +171,7 @@
       "path": "/fr/blog/",
       "status": "published",
       "approvedOn": "2026-10-26",
-      "modifiedOn": "2026-11-25",
+      "modifiedOn": "2026-12-08",
       "publishedOn": "2026-10-26"
     },
     {
@@ -180,7 +180,7 @@
       "path": "/en/blog/",
       "status": "published",
       "approvedOn": "2026-10-26",
-      "modifiedOn": "2026-11-25",
+      "modifiedOn": "2026-12-08",
       "publishedOn": "2026-10-26"
     },
     {
@@ -261,7 +261,7 @@
       "path": "/fr/blog/traitement-documents-ia/",
       "status": "published",
       "approvedOn": "2026-11-17",
-      "modifiedOn": "2026-11-25",
+      "modifiedOn": "2026-12-01",
       "publishedOn": "2026-11-17"
     },
     {
@@ -279,7 +279,7 @@
       "path": "/fr/blog/integrer-llm-entreprise-donnees/",
       "status": "published",
       "approvedOn": "2026-11-25",
-      "modifiedOn": "2026-11-25",
+      "modifiedOn": "2026-12-01",
       "publishedOn": "2026-11-25"
     },
     {
@@ -288,8 +288,44 @@
       "path": "/en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/",
       "status": "published",
       "approvedOn": "2026-11-25",
-      "modifiedOn": "2026-11-25",
+      "modifiedOn": "2026-12-01",
       "publishedOn": "2026-11-25"
+    },
+    {
+      "id": "post",
+      "locale": "fr",
+      "path": "/fr/blog/regie-esn-equipe-integree/",
+      "status": "published",
+      "approvedOn": "2026-12-01",
+      "modifiedOn": "2026-12-08",
+      "publishedOn": "2026-12-01"
+    },
+    {
+      "id": "post",
+      "locale": "en",
+      "path": "/en/blog/llm-vs-ocr-document-extraction/",
+      "status": "published",
+      "approvedOn": "2026-12-01",
+      "modifiedOn": "2026-12-08",
+      "publishedOn": "2026-12-01"
+    },
+    {
+      "id": "post",
+      "locale": "fr",
+      "path": "/fr/blog/agent-ia-entreprise-quand/",
+      "status": "published",
+      "approvedOn": "2026-12-08",
+      "modifiedOn": "2026-12-08",
+      "publishedOn": "2026-12-08"
+    },
+    {
+      "id": "post",
+      "locale": "en",
+      "path": "/en/blog/enterprise-rag-what-it-takes/",
+      "status": "published",
+      "approvedOn": "2026-12-08",
+      "modifiedOn": "2026-12-08",
+      "publishedOn": "2026-12-08"
     }
   ],
   "analytics": {

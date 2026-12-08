@@ -93,3 +93,21 @@ GitHub Pages a été dépublié par JD. L’archive ancienne ne suffit pas à re
 |---|---|---|---|---|---|---|
 | post | fr | /fr/blog/integrer-llm-entreprise-donnees/ | published | 2026-11-25 | 2026-11-25 | 2026-11-25 |
 | post | en | /en/blog/staff-augmentation-vs-outsourcing-vs-embedded-team/ | published | 2026-11-25 | 2026-11-25 | 2026-11-25 |
+
+## Articles publiés le 1er décembre 2026
+
+[Compte rendu de publication](../reports/posts-publication-20261201.md)
+
+| Page | Langue | Chemin canonique | État | Texte/structure validés | Modifiée | Publiée |
+|---|---|---|---|---|---|---|
+| post | fr | /fr/blog/regie-esn-equipe-integree/ | published | 2026-12-01 | 2026-12-01 | 2026-12-01 |
+| post | en | /en/blog/llm-vs-ocr-document-extraction/ | published | 2026-12-01 | 2026-12-01 | 2026-12-01 |
+
+## Articles publiés le 8 décembre 2026
+
+[Compte rendu de publication](../reports/posts-publication-20261208.md)
+
+| Page | Langue | Chemin canonique | État | Texte/structure validés | Modifiée | Publiée |
+|---|---|---|---|---|---|---|
+| post | fr | /fr/blog/agent-ia-entreprise-quand/ | published | 2026-12-08 | 2026-12-08 | 2026-12-08 |
+| post | en | /en/blog/enterprise-rag-what-it-takes/ | published | 2026-12-08 | 2026-12-08 | 2026-12-08 |

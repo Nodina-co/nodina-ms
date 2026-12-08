@@ -8,7 +8,7 @@ const alternates = html => Object.fromEntries([...html.matchAll(/<link\b[^>]*>/g
 ).filter(link => link.hreflang).map(link => [link.hreflang, link.href]));
 
 for (const [language, path] of [
-  ['fr-FR', '/fr/blog/traitement-documents-ia/'],
+  ['fr-FR', '/fr/blog/integrer-llm-entreprise-donnees/'],
   ['en-US', '/en/blog/what-is-an-ai-native-engineer/'],
 ]) {
   test('an untranslated post only advertises its published language: ' + language, () => {
